@@ -8,7 +8,7 @@ Site estático: abra `index.html` no navegador ou publique a pasta em qualquer h
 
 No fim do `index.html`, dentro do `<script>`:
 
-- `WHATSAPP`: link do grupo da equipe no WhatsApp (todos os botões "Fale com Equipe" abrem esse grupo).
+- `WHATSAPP`: link do grupo da equipe no WhatsApp (todos os botões "Fale com a Equipe" abrem esse grupo).
 - `DISCORD`: convite do servidor no Discord.
 - `HORARIO`: horário de atendimento (horário de Brasília) que liga o aviso "Online agora".
 
